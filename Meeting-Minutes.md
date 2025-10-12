@@ -59,3 +59,83 @@ The goal of the meeting was to finalize and complete Sprint 1, and to make sure 
 
 **Next Meeting:**
 The next meeting is scheduled for Thursday, September 25th. During this meeting, the team will begin Sprint 2. The team will begin coding the features and design of the project, and discuss potential issues or concerns that may arise.
+
+---
+
+## Sprint #2
+
+### Meeting #1
+
+**Date:** October 2nd 2025
+ 
+**Time:** 6:30 PM
+
+**In Attendance:**
+Elliot Boismartel, Omar Dbaa, Nameer Hanif, Curtis Moxebo, Nihit Patel, Hesham Rabie, Bijoy Sengupta, Mostafa Maraie
+
+**Goal of Minutes:**
+The goal of the meeting was to share progress and specifically plan out what work should be prioritized and to get started on our tasks, and to make sure all information is complete and up to date. 
+ 
+**Reports:** 
+- Basic folder structure created for the app, and organized:
+  - Frontend:
+    - public
+    - src
+  - Backend:
+    - controllers
+    - middlewares
+    - models
+    - routes
+    - server.js
+- Changed database from MySQL to MongoDB to facilitate collaboration.
+- Frontend members discussed the initial ideas and styling of pages.
+- Backend members discussed the design conventions to be used.
+
+**Next Meeting:**
+The next meeting is scheduled for Monday, October 6th. During this meeting, the team will review progress and problems. The team will ensure the team members are able to contribute to the github repo and solve potential technical difficulties.
+
+---
+
+### Meeting #2
+
+**Date:** October 6th 2025
+ 
+**Time:** 7:00 PM
+
+**In Attendance:**
+Elliot Boismartel, Omar Dbaa, Nameer Hanif, Curtis Moxebo, Nihit Patel, Hesham Rabie, Bijoy Sengupta, Mostafa Maraie
+
+**Goal of Minutes:**
+The goal is to have a short meeting to review the current progress towards Sprint 2 to ensure that the team members were on track to comple their tasks, and resolve possible technical difficulties.
+ 
+**Reports:** 
+- Solved issue with accessing the MongoDB database by adding each team member's respective IP to the list of valid IP adresses that can access the database.
+- Progress for frontend looks great, nice sign up page designed and styled.
+- Progress for backend is on track to be completed, controllers and logic starting to be implemented.
+- Frontend and Backend teams discuss potential misalignments in design: credentials to register a user established clearly.
+
+**Next Meeting:**
+The next meeting is scheduled for Thursday, October 9th. During this meeting, the team will review progress and problems once again. The team will ensure the team members are on track to completing Sprint 2.
+
+---
+
+### Meeting #3
+
+**Date:** October 9th 2025
+ 
+**Time:** 6:30 PM
+
+**In Attendance:**
+Elliot Boismartel, Omar Dbaa, Nameer Hanif, Curtis Moxebo, Nihit Patel, Bijoy Sengupta, Mostafa Maraie
+
+**Goal of Minutes:**
+The goal of the to have a short meeting to review the current progress towards Sprint 2 to ensure that the team members were on track to comple their tasks, and resolve possible technical difficulties.
+ 
+**Reports:** 
+- Solved issues some members of the team were facing regarding running the frontend code locally.
+- Frontend design progressing nicely: Modern home page designed and styled.
+- Backend implementations mostly completed: tickerController and userController, routes, and middlewares.
+- Next priorities established and work towards these priorities is started.
+
+**Next Meeting:**
+The next meeting is scheduled for Sunday, October 12th. During this meeting, the team will review progress and finalize changes. The team will ensure that both the frontend and backend are satisfactory for Sprint 2, and that they work as intended.
