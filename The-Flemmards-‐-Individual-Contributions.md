@@ -54,3 +54,27 @@ This document highlights the individual work done by each member of **The Flemma
 - Created and documented the **README file**, including the tech stack, project description, objectives, and core features.
 - Created and documented the contributions page.
 - Time Spent: 2h
+
+## Sprint 2
+
+### Nameer Hanif
+
+
+### Bijoy
+
+### Omar Dbaa
+
+
+### Hesham Rabie
+
+  
+### Elliot Boismartel
+
+
+### Mostafa Maraie
+
+
+### Curtis Moxebo
+
+
+### Nihit Patel
