@@ -73,11 +73,11 @@ This document highlights the individual work done by each member of **The Flemma
 - Fully implemented and coded the following `routes/` files : `calendar.js`, `events.js`, `registrations.js`, `tickets.js`
 - Fully implemented and coded the following `utils/` files : `authHelpers.js`
 - Fully implemented and coded the following `config/` files : `database.js`
+- Assigned Risks and Priorities to user stories 1-4, 8-10.
 
 Time spent working : 48h
 
 ### Bijoy Sengupta
-
 
 
 ### Omar Dbaa
@@ -102,4 +102,5 @@ Time spent working : 48h
 - Setup TheFlemmardsTeam@gmail.com email and app password for nodemailer.
 - Implemented email confirmation with ticket details for when a user registers for an event (inside registrationController.js) in the backend.
 - Assigned Risks and Priorities to user stories 11-17.
+
 Time Spent: 13h
