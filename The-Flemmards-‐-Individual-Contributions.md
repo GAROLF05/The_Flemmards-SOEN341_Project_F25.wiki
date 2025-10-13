@@ -16,7 +16,7 @@ This document highlights the individual work done by each member of **The Flemma
   - US.XX - Event Cancellation
 - Made minor fixes (spelling, title, assigning tasks to user stories, etc...) concerning the issues.
 
-### Bijoy
+### Bijoy Sengupta
 - Conceptualized and detailed the ideas for:
   - US.16
   - US XX (Third one point under Student - Event Discovery)
@@ -60,9 +60,23 @@ This document highlights the individual work done by each member of **The Flemma
 ## Sprint 2
 
 ### Nameer Hanif
+- Did most of the backend implementation of US.02, US.03 and US.04 (except email sending)
+  - Worked on the QR code implementation, database updates, and all of its edge cases
+  - Worked on the Tickets implementation, database updates, and all of its edge cases
+  - Worked on the Events implementation, database updates, and all of its edge cases
+  - Worked on the `.ics` generation implementation using the `Events` database
+  - Worked on the Registration implementation (including capacity and waitlist handling, database updates, and all of its edge cases
+- Set up the initial backend workflow of this project with the following folders : `config/`, `controllers/`, `middlewares/`, `models/`, `routes/`, `tests/`, `utils/`.
+- Set up the MongoDB database on MongoDB Compass, and MongoDB Atlas. Invited the others to the database so they can use it for their own testing and implementation. Set up the `URI` and `PASSWORD` in a `.env` file.
+- Fully implemented and coded the following `controller/` files : `calendarController.js`, `eventController.js`, `registrationController.js`, `ticketController.js`
+- Fully implemented and coded the following DB `models/` files : `Administrators.js`, `Event.js`, `Organization.js`, `Registrations.js`, `Ticket.js`, `User.js`
+- Fully implemented and coded the following `routes/` files : `calendar.js`, `events.js`, `registrations.js`, `tickets.js`
+- Fully implemented and coded the following `utils/` files : `authHelpers.js`
+- Fully implemented and coded the following `config/` files : `database.js`
 
+Time spent working : 48h
 
-### Bijoy
+### Bijoy Sengupta
 
 
 
