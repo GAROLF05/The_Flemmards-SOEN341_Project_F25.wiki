@@ -99,4 +99,7 @@ Time spent working : 48h
 - Documented and formatted the **Meeting Minutes 1**, **Meeting Minutes 2**, **Meeting Minutes 3**, **Meeting Minutes 4** for Sprint 2.
 - Implemented functionalities for user registration, sign up and loging. (userController.js & users.js) in the backend.
 - Implemented the middleware for authenticating users (auth.js) in the backend.
+- Setup TheFlemmardsTeam@gmail.com email and app password for nodemailer.
 - Implemented email confirmation with ticket details for when a user registers for an event (inside registrationController.js) in the backend.
+- Assigned Risks and Priorities to user stories 11-17.
+Time Spent: 13h
