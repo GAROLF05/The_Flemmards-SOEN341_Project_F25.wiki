@@ -41,7 +41,7 @@ This is a web-app for Campus Event & Ticketing Application to help students disc
 | Mostafa Maraie | 40261020 | @MostafaMaraie | Frontend |
 
 ## Languages & Frameworks
-- **Frontend:** HTML, CSS, JavaScript, tailwind css, ReactJS
+- **Frontend:** JavaScript, HTML, CSS, Tailwind CSS, ReactJS
 - **Backend:** Node.js, Express.js
-- **Database:** MySQL (XAMPP for local development)
+- **Database:** MongoDB (mongoose)
 - **Other:** Cookie-based session handling
