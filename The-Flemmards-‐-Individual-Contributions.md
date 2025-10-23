@@ -93,7 +93,12 @@ Time spent working : 48h
 
 
 ### Curtis Moxebo
+- Setup the frontend project using React, vite and tailwind
+- Design and implement the login and signup page
+- Design and implement the student page
+- Design and implement the organizer page
 
+Time spent: 48h
 
 ### Nihit Patel
 - Documented and formatted the **Meeting Minutes 1**, **Meeting Minutes 2**, **Meeting Minutes 3**, **Meeting Minutes 4** for Sprint 2.
