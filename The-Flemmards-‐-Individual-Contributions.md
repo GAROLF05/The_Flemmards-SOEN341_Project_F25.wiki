@@ -109,3 +109,58 @@ Time spent: 48h
 - Assigned Risks and Priorities to user stories 11-17.
 
 Time Spent: 13h
+
+---
+
+## Sprint 3
+
+### Nameer Hanif
+- Did the frontend-backend implementation of US.01 (Event Discovery)
+  - Fetching all events, displaying them in the main page
+  - Added a default image for all events without a picture
+  - Implemented a score system algorithm for featured events so it automatically changes based on the score
+ 
+- Did the frontend-backend implementation of US.08 (Event Creation)
+  - Modified the form to include an image input
+  - Modified date to be start at and end at fields
+  - Added a "details" modal in the Event Cards to show the details of the events
+
+- Did the frontend-backend implementation of US.11 (Tools - Track attendance)
+  - Implemented a "Export to CSV" button below the "Details" and "Analytics" buttons
+
+- Did the frontend-backend implementation of US.13 (Platform Oversight)
+  - Implemented the "Approve Organizers" feature
+    - In the organizer's page, after signing up as an organizer, it "freezes" the page so the organizer c/n do anything until approval
+    - In the administrator's page, implemented a moderation button with a moderation modal and card showing organizer account details, alongside details of organization, with an "approve"/"reject" organizer button with reason for rejection
+    - Implemented a "re-approve" organizer button for future Support implementation
+
+- Refined US.15 (Administrator Analytics) by adding more statistics from the `getDashboardStats` API in `adminController.js`
+
+- Did the frontend-backend implementation of US.17 (Management)
+  - Implemented a moderation button, with a moderation modal and card showing the organization's details, and all the events, alongside the number of registrations with a "Suspend"/"Unsuspend" Organization button
+  - Implemented frontend handling of the organization suspension in the organizer's page, and in the student's event page by not allowing them to register to the event of a suspended organization
+
+Total time spent : 36h
+
+
+### Bijoy Sengupta
+
+
+### Omar Dbaa
+
+
+### Hesham Rabie
+
+  
+### Elliot Boismartel
+
+
+### Mostafa Maraie
+
+
+### Curtis Moxebo
+
+
+### Nihit Patel
+
+
