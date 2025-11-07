@@ -162,5 +162,8 @@ Total time spent : 36h
 
 
 ### Nihit Patel
+- Wrote and formatted all the **Meeting Minutes 1-4** for Sprint 3.  
+- Created the block diagram describing the system's architecture.
+- Defined a list of acceptance tests for every user story.
 
-
+Time Spent: 8h
