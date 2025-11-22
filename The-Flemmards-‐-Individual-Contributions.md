@@ -167,3 +167,35 @@ Total time spent : 36h
 - Defined a list of acceptance tests for every user story.
 
 Time Spent: 8h
+
+---
+
+## Sprint 4
+
+### Nameer Hanif
+- Performed all backend unit, integration and system tests for all API endpoints
+- Fixed some implementation issues from the failed test results
+
+Time Spent: 8h
+
+### Bijoy Sengupta
+
+
+### Omar Dbaa
+
+
+### Hesham Rabie
+
+  
+### Elliot Boismartel
+
+
+### Mostafa Maraie
+
+
+### Curtis Moxebo
+
+
+### Nihit Patel
+
+
