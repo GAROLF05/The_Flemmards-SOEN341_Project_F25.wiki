@@ -179,7 +179,7 @@ Time Spent: 8h
 - Performed all static analysis using `eslint` for JavaScript.
 - Provided with full testing documentation containing, acceptance criteria, test results and bug fixes
 
-Time Spent: 8h
+Time Spent: 24h
 
 ### Bijoy Sengupta
 
